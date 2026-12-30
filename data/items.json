@@ -2,202 +2,202 @@
  {
   "slug": "luz-hoy",
   "title": "Precio de la luz hoy (PVPC)",
-  "summary": "PVPC hora a hora del 29 de diciembre de 2026 en la península, en €/kWh. PVPC es la tarifa regulada de la península; no incluye ofertas del mercado libre ni Canarias/Baleares. Las 6 horas más baratas van marcadas: ahí se ve cuándo conviene poner la lavadora o cargar el coche.",
+  "summary": "PVPC hora a hora del 30 de diciembre de 2026 en la península, en €/kWh. PVPC es la tarifa regulada de la península; no incluye ofertas del mercado libre ni Canarias/Baleares. Las 6 horas más baratas van marcadas: ahí se ve cuándo conviene poner la lavadora o cargar el coche.",
   "group": "Luz",
-  "updated": "2026-12-29",
-  "source": "https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real?start_date=2026-12-29T00:00&end_date=2026-12-29T23:59&time_trunc=hour",
+  "updated": "2026-12-30",
+  "source": "https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real?start_date=2026-12-30T00:00&end_date=2026-12-30T23:59&time_trunc=hour",
   "facts": [
    [
     "Precio medio PVPC",
-    "0,214 €/kWh"
+    "0,227 €/kWh"
    ],
    [
     "Hora más barata",
-    "04:00 (0,120 €/kWh)"
+    "14:00 (0,168 €/kWh)"
    ],
    [
     "Hora más cara",
-    "20:00 (0,393 €/kWh)"
+    "20:00 (0,331 €/kWh)"
    ],
    [
     "Mejores 3 horas seguidas",
-    "03:00–05:00"
+    "14:00–16:00"
    ],
    [
     "Diferencia con la media de 7 días",
-    "+0,031 €/kWh"
+    "+0,042 €/kWh"
    ],
    [
     "Precio medio mercado spot",
-    "0,135 €/kWh"
+    "0,162 €/kWh"
    ]
   ],
   "bars": [
    [
     "00:00",
-    0.14969,
-    "0,150 €/kWh",
+    0.22295,
+    "0,223 €/kWh",
     false
    ],
    [
     "01:00",
-    0.12997,
-    "0,130 €/kWh",
-    true
+    0.20242,
+    "0,202 €/kWh",
+    false
    ],
    [
     "02:00",
-    0.1298,
-    "0,130 €/kWh",
-    true
+    0.2028,
+    "0,203 €/kWh",
+    false
    ],
    [
     "03:00",
-    0.12403,
-    "0,124 €/kWh",
+    0.19143,
+    "0,191 €/kWh",
     true
    ],
    [
     "04:00",
-    0.11993,
-    "0,120 €/kWh",
+    0.18359,
+    "0,184 €/kWh",
     true
    ],
    [
     "05:00",
-    0.12674,
-    "0,127 €/kWh",
+    0.18194,
+    "0,182 €/kWh",
     true
    ],
    [
     "06:00",
-    0.1333,
-    "0,133 €/kWh",
+    0.19819,
+    "0,198 €/kWh",
     false
    ],
    [
     "07:00",
-    0.17003,
-    "0,170 €/kWh",
+    0.19718,
+    "0,197 €/kWh",
     false
    ],
    [
     "08:00",
-    0.23529,
-    "0,235 €/kWh",
+    0.23351,
+    "0,234 €/kWh",
     false
    ],
    [
     "09:00",
-    0.21595,
-    "0,216 €/kWh",
+    0.21962,
+    "0,220 €/kWh",
     false
    ],
    [
     "10:00",
-    0.20891,
-    "0,209 €/kWh",
+    0.28685,
+    "0,287 €/kWh",
     false
    ],
    [
     "11:00",
-    0.17529,
-    "0,175 €/kWh",
+    0.26413,
+    "0,264 €/kWh",
     false
    ],
    [
     "12:00",
-    0.17264,
-    "0,173 €/kWh",
+    0.2376,
+    "0,238 €/kWh",
     false
    ],
    [
     "13:00",
-    0.17523,
-    "0,175 €/kWh",
+    0.22485,
+    "0,225 €/kWh",
     false
    ],
    [
     "14:00",
-    0.12792,
-    "0,128 €/kWh",
+    0.16831,
+    "0,168 €/kWh",
     true
    ],
    [
     "15:00",
-    0.15176,
-    "0,152 €/kWh",
-    false
+    0.18044,
+    "0,180 €/kWh",
+    true
    ],
    [
     "16:00",
-    0.20707,
-    "0,207 €/kWh",
+    0.1937,
+    "0,194 €/kWh",
     false
    ],
    [
     "17:00",
-    0.28946,
-    "0,289 €/kWh",
+    0.21722,
+    "0,217 €/kWh",
     false
    ],
    [
     "18:00",
-    0.38748,
-    "0,387 €/kWh",
+    0.29921,
+    "0,299 €/kWh",
     false
    ],
    [
     "19:00",
-    0.38477,
-    "0,385 €/kWh",
+    0.3014,
+    "0,301 €/kWh",
     false
    ],
    [
     "20:00",
-    0.39254,
-    "0,393 €/kWh",
+    0.3312,
+    "0,331 €/kWh",
     false
    ],
    [
     "21:00",
-    0.38866,
-    "0,389 €/kWh",
+    0.31715,
+    "0,317 €/kWh",
     false
    ],
    [
     "22:00",
-    0.29052,
-    "0,291 €/kWh",
+    0.21252,
+    "0,213 €/kWh",
     false
    ],
    [
     "23:00",
-    0.24384,
-    "0,244 €/kWh",
-    false
+    0.1799,
+    "0,180 €/kWh",
+    true
    ]
   ]
  },
  {
   "slug": "luz-semana",
   "title": "Precio medio de la luz, últimos 7 días (PVPC)",
-  "summary": "Media del PVPC peninsular en los 7 días con dato hasta el 29 de diciembre de 2026, en €/kWh (EUR/MWh de REE partido por 1.000). PVPC es la tarifa regulada de la península; no incluye ofertas del mercado libre ni Canarias/Baleares. Las barras son el perfil horario medio; las 6 horas más baratas van marcadas.",
+  "summary": "Media del PVPC peninsular en los 7 días con dato hasta el 30 de diciembre de 2026, en €/kWh (EUR/MWh de REE partido por 1.000). PVPC es la tarifa regulada de la península; no incluye ofertas del mercado libre ni Canarias/Baleares. Las barras son el perfil horario medio; las 6 horas más baratas van marcadas.",
   "group": "Luz",
-  "updated": "2026-12-29",
-  "source": "https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real?start_date=2026-12-23T00:00&end_date=2026-12-29T23:59&time_trunc=hour",
+  "updated": "2026-12-30",
+  "source": "https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real?start_date=2026-12-24T00:00&end_date=2026-12-30T23:59&time_trunc=hour",
   "facts": [
    [
     "Precio medio PVPC",
-    "0,183 €/kWh"
+    "0,185 €/kWh"
    ],
    [
     "Hora más barata",
-    "14:00 (0,116 €/kWh)"
+    "14:00 (0,118 €/kWh)"
    ],
    [
     "Hora más cara",
-    "20:00 (0,278 €/kWh)"
+    "20:00 (0,280 €/kWh)"
    ],
    [
     "Mejores 3 horas seguidas",
@@ -209,152 +209,152 @@
    ],
    [
     "Día más caro",
-    "2026-12-24 (0,220 €/kWh)"
+    "2026-12-30 (0,227 €/kWh)"
    ]
   ],
   "bars": [
    [
     "00:00",
-    0.168886,
-    "0,169 €/kWh",
+    0.175594,
+    "0,176 €/kWh",
     false
    ],
    [
     "01:00",
-    0.157207,
-    "0,157 €/kWh",
+    0.161936,
+    "0,162 €/kWh",
     false
    ],
    [
     "02:00",
-    0.15488,
-    "0,155 €/kWh",
+    0.161597,
+    "0,162 €/kWh",
     false
    ],
    [
     "03:00",
-    0.146999,
-    "0,147 €/kWh",
-    true
+    0.155089,
+    "0,155 €/kWh",
+    false
    ],
    [
     "04:00",
-    0.144157,
-    "0,144 €/kWh",
+    0.150541,
+    "0,151 €/kWh",
     true
    ],
    [
     "05:00",
-    0.147014,
-    "0,147 €/kWh",
+    0.151104,
+    "0,151 €/kWh",
     true
    ],
    [
     "06:00",
-    0.153161,
-    "0,153 €/kWh",
+    0.156487,
+    "0,156 €/kWh",
     false
    ],
    [
     "07:00",
-    0.163073,
+    0.16345,
     "0,163 €/kWh",
     false
    ],
    [
     "08:00",
-    0.197723,
-    "0,198 €/kWh",
+    0.196194,
+    "0,196 €/kWh",
     false
    ],
    [
     "09:00",
-    0.175779,
-    "0,176 €/kWh",
-    false
-   ],
-   [
-    "10:00",
-    0.176693,
+    0.17655,
     "0,177 €/kWh",
     false
    ],
    [
+    "10:00",
+    0.18045,
+    "0,180 €/kWh",
+    false
+   ],
+   [
     "11:00",
-    0.15255,
-    "0,153 €/kWh",
+    0.15793,
+    "0,158 €/kWh",
     false
    ],
    [
     "12:00",
-    0.150863,
-    "0,151 €/kWh",
-    false
+    0.153154,
+    "0,153 €/kWh",
+    true
    ],
    [
     "13:00",
-    0.150677,
+    0.150919,
     "0,151 €/kWh",
     true
    ],
    [
     "14:00",
-    0.115989,
-    "0,116 €/kWh",
+    0.117909,
+    "0,118 €/kWh",
     true
    ],
    [
     "15:00",
-    0.128853,
-    "0,129 €/kWh",
+    0.129917,
+    "0,130 €/kWh",
     true
    ],
    [
     "16:00",
-    0.16668,
-    "0,167 €/kWh",
+    0.164214,
+    "0,164 €/kWh",
     false
    ],
    [
     "17:00",
-    0.213071,
-    "0,213 €/kWh",
+    0.21211,
+    "0,212 €/kWh",
     false
    ],
    [
     "18:00",
-    0.274984,
-    "0,275 €/kWh",
-    false
-   ],
-   [
-    "19:00",
-    0.275563,
-    "0,276 €/kWh",
-    false
-   ],
-   [
-    "20:00",
-    0.278146,
-    "0,278 €/kWh",
-    false
-   ],
-   [
-    "21:00",
-    0.274406,
+    0.27408,
     "0,274 €/kWh",
     false
    ],
    [
+    "19:00",
+    0.274191,
+    "0,274 €/kWh",
+    false
+   ],
+   [
+    "20:00",
+    0.279996,
+    "0,280 €/kWh",
+    false
+   ],
+   [
+    "21:00",
+    0.274853,
+    "0,275 €/kWh",
+    false
+   ],
+   [
     "22:00",
-    0.22031,
-    "0,220 €/kWh",
+    0.217101,
+    "0,217 €/kWh",
     false
    ],
    [
     "23:00",
-    0.199624,
-    "0,200 €/kWh",
+    0.194527,
+    "0,195 €/kWh",
     false
    ]
   ]
@@ -366,7 +366,7 @@
   "group": "Gas",
   "updated": "2026-10-01",
   "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
-  "verified": "2026-12-29",
+  "verified": "2026-12-30",
   "facts": [
    [
     "Término fijo",
@@ -394,7 +394,7 @@
    ],
    [
     "Verificado",
-    "2026-12-29"
+    "2026-12-30"
    ]
   ]
  },
@@ -405,7 +405,7 @@
   "group": "Gas",
   "updated": "2026-10-01",
   "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
-  "verified": "2026-12-29",
+  "verified": "2026-12-30",
   "facts": [
    [
     "Término fijo",
@@ -433,7 +433,7 @@
    ],
    [
     "Verificado",
-    "2026-12-29"
+    "2026-12-30"
    ]
   ]
  },
@@ -444,7 +444,7 @@
   "group": "Gas",
   "updated": "2026-10-01",
   "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
-  "verified": "2026-12-29",
+  "verified": "2026-12-30",
   "facts": [
    [
     "Término fijo",
@@ -472,7 +472,7 @@
    ],
    [
     "Verificado",
-    "2026-12-29"
+    "2026-12-30"
    ]
   ]
  },
@@ -483,7 +483,7 @@
   "group": "Gas",
   "updated": "2026-10-01",
   "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
-  "verified": "2026-12-29",
+  "verified": "2026-12-30",
   "facts": [
    [
     "Término fijo",
@@ -511,7 +511,7 @@
    ],
    [
     "Verificado",
-    "2026-12-29"
+    "2026-12-30"
    ]
   ]
  },
